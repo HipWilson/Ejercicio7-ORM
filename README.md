@@ -20,7 +20,7 @@ Se modeló una biblioteca que gestiona libros, autores, editoriales, categorías
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <url-del-repositorio>
+git clone <https://github.com/HipWilson/Ejercicio7-ORM.git>
 cd ejercicio7-orm
 ```
 
